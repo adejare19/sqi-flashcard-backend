@@ -5,8 +5,8 @@ dotenv.config()
 const app = express()
 const PORT = process.env.PORT || 4005
 
-app.listen (portNumber, () =>{
-    console.log('port is running on http://localhost:${PortNumber}');
+app.listen (PORT, () =>{
+    console.log('App is running');
     
 })
 app.get("/api/v1", (req, res)=>{
